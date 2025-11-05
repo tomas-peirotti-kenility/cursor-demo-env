@@ -1,0 +1,69 @@
+# Docker
+.dockerignore
+
+# Docker volumes
+volumes/
+data/
+
+# Docker build cache
+.docker/
+
+# Docker logs
+logs/
+*.log
+
+# Docker temporary files
+tmp/
+temp/
+
+# Docker secrets (if any)
+secrets/
+.env.local
+.env.*.local
+
+# Docker Compose override files (usually contain local configs)
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Docker machine files
+.docker/machine/
+
+# Docker registry cache
+.docker/registry/
+
+# Docker buildx cache
+.docker/buildx/
+
+# Kubernetes (if used with Docker)
+.kube/
+
+# Minikube
+.minikube/
+
+# Docker Desktop
+Docker Desktop/
+docker-desktop/
+
+# Container runtime files
+containerd/
+runc/
+
+# Build artifacts
+build/
+dist/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
